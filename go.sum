@@ -1,0 +1,4 @@
+github.com/LuYifei2011/tos-app-kit/go v0.4.0 h1:VrIqrnKrOohL+/kj2iX4VAe5lBQeENFBT8di/Z2syxY=
+github.com/LuYifei2011/tos-app-kit/go v0.4.0/go.mod h1:TMOxmqygEYnOAm1NJ7BZeBZXTqAV5RlinSKvDDHp1wQ=
+golang.org/x/sys v0.48.0 h1:bbX/i/6MgT9BVLM9RT1thmxL04yeTAhbEz4SyadbXoo=
+golang.org/x/sys v0.48.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=

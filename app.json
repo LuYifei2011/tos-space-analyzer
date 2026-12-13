@@ -1,0 +1,16 @@
+{
+  "id": "space-analyzer",
+  "version": "0.1.0",
+  "name": {
+    "zh-CN": "存储空间分析器",
+    "en-US": "Storage Analyzer"
+  },
+  "description": {
+    "zh-CN": "跨共享文件夹分析空间分布，探索冷数据、比对重复文件，模拟清理并导出交互报告。",
+    "en-US": "Explore storage across shared folders, locate cold and duplicate files, simulate cleanup and export interactive reports."
+  },
+  "publisher": "LuYifei2011",
+  "email": "LuYifei2011@users.noreply.github.com",
+  "help": "https://github.com/LuYifei2011/tos-space-analyzer",
+  "beta": true
+}
