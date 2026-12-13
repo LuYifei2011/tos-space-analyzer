@@ -1,6 +1,6 @@
 {
   "id": "space-analyzer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": {
     "zh-CN": "存储空间分析器",
     "en-US": "Storage Analyzer"
